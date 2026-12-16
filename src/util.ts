@@ -33,6 +33,7 @@ export const prettierFile = (content: string): [string, boolean] => {
       printWidth: 100,
       parser: 'typescript',
       ...defaultPrettierOptions,
+      endOfLine: 'crlf',
     });
   } catch (error) {
     hasError = true;
